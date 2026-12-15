@@ -1,138 +1,67 @@
-<h1 align="center">Hi there, I'm Srushti 👋</h1>
+<h1 align="center">Hi, I'm Srushti Waichal 👋</h1>
 <p align="center">
-  <b>AI Explorer • Data Enthusiast • Builder of Curious Things</b><br/>
-  M.S. Computer Science @ Illinois Institute of Technology | Chicago, IL
+  <strong>AI Engineer • Agent Deployment • Full-Stack Engineering</strong><br/>
+  M.S. in Computer Science · Illinois Institute of Technology
 </p>
-
----
-
-### 📚 Who Am I?
-
-I'm Srushti Waichal, a passionate graduate student on a journey to explore and innovate using the power of **AI**, **Machine Learning**, and **Data Engineering**. I build projects that matter—tools that solve real-world problems, simplify complex processes, and make life smarter.
-
-I thrive at the intersection of creativity, logic, and technology. I love experimenting with AI APIs, creating prototypes, and pushing boundaries.
-
-> "Build first. Ask later. Iterate always."
-
----
-
-### 🔧 Tech Toolbox
-
-Here are the tools and technologies I use to build, analyze, and innovate:
-
-```yaml
-Languages:        Python, SQL, R, C++, DAX
-Libraries:        Pandas, NumPy, Scikit-Learn, NLTK, spaCy, Matplotlib, Seaborn
-Frameworks:       TensorFlow, Streamlit, Flask
-AI/ML Platforms:  OpenAI API, Hugging Face, LangChain, AutoML, Google Colab
-Cloud:            Google Cloud Platform (GCP), Amazon Web Services (AWS)
-Data & BI:        Tableau, Power BI, Collibra, Informatica
-Other Tools:      Git, GitHub, Jira, Agile, Scapy, VS Code, Notion
-```
-
----
-
-### 💼 Featured Projects
-
-#### 🔐 Zero Trust AI Architecture  
-**Tools**: Python, Scapy, Pandas, Isolation Forest, Matplotlib  
-Built a robust network anomaly detection model using Zero Trust principles. Designed real-time dashboards for compliance-based threat response in academic and enterprise settings.
-
-> _Result_: Project delivered ahead of schedule with full anomaly visualization and stakeholder presentation.
-
----
-
-#### 🎓 NLP-Based Automated Question Generator  
-**Tools**: BERT, spaCy, NLTK, Python  
-Developed a sequence-to-sequence NLP model for generating academic questions from raw text. Published a research paper detailing the model pipeline and accuracy gains.
-
-> _Improved contextual accuracy from 85% to 90%._  
-📄 [Read the paper](https://www.ijraset.com/research-paper/review-on-automated-question-generator-using-nlp)
-
----
-
-#### 🧵 AI Assistant for Internal Knowledge Search (Concept Project)  
-**Tools**: OpenAI GPT-4, Streamlit, Python  
-Designed a prototype chatbot to help corporate teams navigate internal policy documents and FAQs. Inspired by real-world business needs like those at New Home Star.
-
-> _Business Value_: Reduces onboarding time and improves cross-team efficiency.
-
----
-
-### 🔍 AI Trend Spotting: My Research Briefs
-
-Every week, I explore and summarize trending AI tools, models, and breakthroughs. Here’s a recent sample:
-
-#### 📊 July 2025 AI Briefing
-- **Claude 3.5 Sonnet** – High-reliability LLM for summarization, excels in compliance-heavy workflows.
-- **CrewAI & AutoGen** – LLM agent orchestration frameworks simulating human task flows.
-- **Perplexity AI** – Smart AI-powered research assistant that cites sources and adapts to user tone.
-
-> These tools excite me because they bridge business needs with AI in smart, scalable ways.
-
----
-
-### 👩‍💼 Experience Snapshot
-
-#### 🧑‍💻 Machine Learning Intern – Verzeo Software
-- Analyzed complex compliance data sets using Python and SQL.
-- Boosted ML model accuracy by 15% through hyperparameter tuning.
-- Ensured adherence to data documentation standards.
-
-#### 📅 Technical Support Assistant – Illinois Tech
-- Supported 500+ users with systems troubleshooting.
-- Created compliance-aligned dashboards and documentation.
-- Interfaced between stakeholders and tech teams.
-
-#### 🎡 Software Developer Intern – Sukrut
-- Built secure backend APIs in MySQL + C++.
-- Increased data efficiency by 30% using parallel computing.
-
----
-
-### 📄 Resume & Portfolio
-
-- 🔗 [LinkedIn](https://linkedin.com/in/srushti-waichal)
-- 💻 [GitHub](https://github.com/srushti-w)
-- 🔄 [Notion Portfolio](https://www.notion.so/) <!-- Replace with your Notion link -->
-- 📄 [Resume PDF]() <!-- Upload resume file and add link -->
-
----
-
-### ✨ What People Say About Me
-
-> "Srushti is curious, collaborative, and resourceful. She never stops learning."
-
-> "She turns AI theory into real, usable tools."
-
-> "She simplifies the complex and builds with impact."
-
----
-
-### 🚶‍♀️ Currently...
-
-- Working on a personal AI assistant built with OpenAI + LangChain
-- Learning CrewAI for multi-agent collaboration
-- Reading research on RAG + vector databases
-
----
-
-### 🤝 Let's Connect!
-
-- 📧 Email: [srushtiwaichal@gmail.com](mailto:srushtiwaichal@gmail.com)
-- 👥 LinkedIn: [linkedin.com/in/srushti-waichal](https://linkedin.com/in/srushti-waichal)
-- 🎨 Portfolio: [Notion](https://www.notion.so/)
-
----
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=srushti-w&theme=default" alt="GitHub Streak"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=srushti-w&layout=compact" alt="Top Languages"/>
-</p>
+  <a href="https://linkedin.com/in/srushti-waichal">LinkedIn</a> ·
+  <a href="mailto:srushtiwaichal@gmail.com">Email</a>
+</p>About me
+I build and deploy AI-powered applications that connect conversational intelligence with real business workflows. My work spans real-time voice agents, LLM application engineering, enterprise integrations, full-stack development, and cloud-based data infrastructure.
 
----
+I enjoy working across the entire product lifecycle: understanding a problem, designing the agent or application, integrating external systems, shipping to production, and improving it through testing, monitoring, and user feedback.
 
+My focus is on making AI systems useful, reliable, and production-ready.
+What I build
+Area	Work
+Conversational AI & Voice Agents	Real-time speech-to-text, LLM orchestration, text-to-speech, telephony, prompt engineering, tool calling, turn-taking, conversational state, and human handoffs.
+Agent Reliability & Evaluation	Transcript analysis, multi-turn testing, failure-mode investigation, guardrails, fallback behavior, retries, concurrency, and monitoring.
+Enterprise Integrations	CRM/DMS integrations, scheduling workflows, customer data synchronization, authenticated REST APIs, webhooks, and event-driven automation.
+Full-Stack Applications	Operational dashboards, internal tools, customer-facing websites, CRM workflows, reporting, and data visualization.
+Data Engineering & Cloud	ETL pipelines, incremental and historical backfills, database migrations, scheduled jobs, automated testing, CI/CD, and containerized cloud deployments.
+
+
+Technical stack
+Domain	Technologies
+Languages	Python, TypeScript, JavaScript, SQL; prior experience with C++ and R
+AI & LLMs	OpenAI, Google Gemini, Groq, LangChain, LangGraph, Hugging Face; RAG, prompt engineering, structured outputs, function/tool calling
+Real-time Voice AI	Pipecat, Deepgram, Cartesia, ElevenLabs, Twilio, WebSockets, WebRTC
+Backend & APIs	FastAPI, Flask, Node.js, Express, Pydantic, REST, GraphQL, OAuth, JWT
+Frontend	React, Next.js, Vite, Tailwind CSS, shadcn/ui, TanStack Query
+Data & Messaging	PostgreSQL, MySQL, Redis, Neon, SQLAlchemy, Drizzle ORM, BullMQ, Celery, Pandas
+Cloud & DevOps	Google Cloud Platform (Cloud Run, Cloud Run Jobs, Cloud Scheduler, Cloud Storage, Artifact Registry, Secret Manager), Docker, GitHub Actions, Git
+Quality & Analytics	Integration testing, Vitest, Playwright, OpenTelemetry, Plotly, Recharts, Tableau, Power BI
+
+
+Selected engineering work
+Real-time conversational AI
+Built and iterated on voice-agent workflows for customer outreach and service interactions, spanning conversation design, real-time audio pipelines, external tools and integrations, and quality evaluation.
+
+Stack: Python · FastAPI · Pipecat · Deepgram · TTS integrations · Twilio · PostgreSQL
+CRM integration & workflow automation
+Developed API integrations and automation that connect customer data, lead qualification, outbound communication, scheduling, and follow-up workflows to business systems.
+
+Stack: Python · TypeScript · REST APIs · Webhooks · PostgreSQL · MySQL
+Cloud data pipelines & migration tooling
+Worked on database synchronization, historical data backfills, migration validation, and automated reporting, with scheduled containerized jobs, integration tests, and deployment workflows.
+
+Stack: TypeScript · Node.js · Python · PostgreSQL · MySQL · Docker · Google Cloud · GitHub Actions
+Full-stack operational platforms
+Built dynamic dashboards and internal web applications for operational visibility, workflow management, reporting, and customer-facing experiences.
+
+Stack: React · Next.js · Express · Tailwind CSS · Drizzle ORM · Redis
+Much of my recent engineering work is in private company repositories. The descriptions above highlight the work at a high level without sharing proprietary code or customer data.
+
+Public projects & research
+- OpenAI Lead Bot — LLM-powered application project.
+- Integrating AI with Zero Trust Architecture — Network anomaly detection and security analytics using machine learning.
+- Automated Question Generator using NLP — Academic question generation from text using NLP. Published research paper.
+- Privacy in Social Network Data Analysis — Research exploring cryptography and differential privacy.
+Currently exploring
+- Production AI agent architecture, evaluation, and deployment
+- Low-latency conversational AI and reliable tool execution
+- Human-in-the-loop workflows and enterprise AI product development
+- Scalable cloud infrastructure and data-intensive applications
 <p align="center">
-👋 Thanks for visiting! Always building. Always learning.
+  <em>Building AI that works beyond the demo.</em>
 </p>
